@@ -13,9 +13,9 @@ The paper studies QoT estimation when training and deployment data come from dif
 - a classification head trained on top of the same representation,
 - an optional few-shot fine-tuning stage on a small amount of target-domain data.
 
-Framework overview of the method:
+Framework overview from the paper:
 
-![Framework of the joint contrastive and classification pipeline](assets/framework_pipeline.svg)
+![Framework of the joint contrastive and classification pipeline](assets/framework_pipeline.png)
 
 In the manuscript, the joint method improves robustness under challenging transfers and adapts quickly when only 1-4% labeled target data is available.
 
@@ -57,54 +57,6 @@ The baseline notebook uses additional packages that are not pinned in `requireme
 ```bash
 pip install xgboost catboost
 ```
-
-## Data Layout
-
-Datasets and trained checkpoints are intentionally not committed to the repository.
-
-The main training script accepts arbitrary CSV paths, but the committed JSON configs expect the following aliases inside `datasets/`:
-
-```text
-datasets/data1.csv
-datasets/target1.csv
-datasets/data2.csv
-datasets/target2.csv
-```
-
-In this local workspace, the raw cleaned files are named:
-
-```text
-datasets/cleaned_lightpath_dataset.csv
-datasets/cleaned_lightpath_target.csv
-datasets/cleaned_lightpath_dataset_2.csv
-datasets/cleaned_lightpath_target_2.csv
-```
-
-If your local files keep the `cleaned_lightpath_*` names, either:
-
-1. pass those paths explicitly on the command line, or
-2. edit the JSON configs to point to your local filenames.
-
-For the few-shot experiments in `configs_final/`, the code additionally expects derived files such as:
-
-```text
-datasets/data1_1perc.csv
-datasets/data1_1perc_target.csv
-datasets/data1_minus_1perc.csv
-datasets/data1_minus_1perc_target.csv
-datasets/data2_1perc.csv
-datasets/data2_1perc_target.csv
-datasets/data2_minus_1perc.csv
-datasets/data2_minus_1perc_target.csv
-```
-
-These are generated with:
-
-```bash
-python create_perc_datasets.py --data-dir datasets --percs 1,2,3,4,5
-```
-
-Note that `create_perc_datasets.py` itself expects the shorter `data1.csv` / `data2.csv` aliases.
 
 ## Running Experiments
 
@@ -196,9 +148,3 @@ If you use this repository, please cite the accompanying paper. A GitHub-compati
 ## License
 
 The repository now includes an [MIT License](LICENSE) for the code in this project.
-
-License scope note:
-
-- The MIT license is intended for the source code and repository-authored documentation.
-- External datasets are not redistributed in this repository and remain subject to their original terms.
-- The framework schematic in `assets/framework_pipeline.svg` is a repository-authored redraw intended for the public project page.
