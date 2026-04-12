@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the software and the accompanying paper."
+title: "QoT-transfer-learning"
+type: software
+authors:
+  - family-names: "Al Housseini"
+    given-names: "Ali"
+    affiliation: "University of Applied Sciences and Arts of Southern Switzerland; University of Italian Switzerland"
+  - family-names: "Natalino"
+    given-names: "Carlos"
+    affiliation: "Chalmers University of Technology"
+  - family-names: "Monti"
+    given-names: "Paolo"
+    affiliation: "Chalmers University of Technology"
+  - family-names: "Ayoub"
+    given-names: "Omran"
+    affiliation: "University of Applied Sciences and Arts of Southern Switzerland"
+keywords:
+  - optical networks
+  - quality of transmission
+  - contrastive learning
+  - transfer learning
+  - domain generalization
+abstract: >-
+  Code accompanying the ONDM 2026 paper on joint contrastive and classification
+  learning for cross-domain QoT estimation in optical networks.
+preferred-citation:
+  type: conference-paper
+  title: "Cross-Domain Generalization in Optical Networks via Joint Contrastive and Classification Learning"
+  year: 2026
+  authors:
+    - family-names: "Al Housseini"
+      given-names: "Ali"
+    - family-names: "Natalino"
+      given-names: "Carlos"
+    - family-names: "Monti"
+      given-names: "Paolo"
+    - family-names: "Ayoub"
+      given-names: "Omran"
+  conference: "International Conference on Optical Network Design and Modeling (ONDM)"
