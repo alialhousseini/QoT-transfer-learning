@@ -37,4 +37,5 @@ preferred-citation:
       given-names: "Paolo"
     - family-names: "Ayoub"
       given-names: "Omran"
-  conference: "International Conference on Optical Network Design and Modeling (ONDM)"
+  conference:
+    name: "International Conference on Optical Network Design and Modeling (ONDM)"
