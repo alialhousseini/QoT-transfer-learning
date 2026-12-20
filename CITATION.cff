@@ -28,6 +28,7 @@ preferred-citation:
   type: conference-paper
   title: "Cross-Domain Generalization in Optical Networks via Joint Contrastive and Classification Learning"
   year: 2026
+  doi: "10.23919/ONDM68511.2026.11618821"
   authors:
     - family-names: "Al Housseini"
       given-names: "Ali"
